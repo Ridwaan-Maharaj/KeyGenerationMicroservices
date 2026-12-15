@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KeyGeneration.Consumer/KeyGeneration.Consumer.csproj" />
+    <Project Path="src/KeyGeneration.Contracts/KeyGeneration.Contracts.csproj" />
+    <Project Path="src/KeyGeneration.Producer/KeyGeneration.Producer.csproj" />
+  </Folder>
+</Solution>
